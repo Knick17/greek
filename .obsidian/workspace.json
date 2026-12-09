@@ -4,17 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "a873e7ef0ceadf31",
+        "id": "613a8d01ead437a3",
         "type": "tabs",
         "children": [
           {
-            "id": "a89bce285f362b13",
+            "id": "a31298a325df9242",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "tasks/Greek-it-easy/2611.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "2611"
+            }
+          },
+          {
+            "id": "a7efc58a1a0cbf38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "грамматика/Предлог σε.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Предлог σε"
+            }
+          },
+          {
+            "id": "cdc78e1e634fd279",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "грамматика/склонения_сущ.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "склонения_сущ"
             }
           }
         ]
@@ -79,7 +111,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "5400e88daf638716",
@@ -197,46 +230,15 @@
     "type": "floating",
     "children": [
       {
-        "id": "b7e8cb94819f2849",
+        "id": "f2e57ed7b854d670",
         "type": "window",
         "children": [
           {
-            "id": "df37b4f2fef8ff16",
+            "id": "dc3ec9502405a5b4",
             "type": "tabs",
             "children": [
               {
-                "id": "577a2cb9254c4856",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Хориков.pdf"
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "Хориков"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 823,
-        "y": -1286,
-        "width": 1304,
-        "height": 742,
-        "maximize": false,
-        "zoom": 1
-      },
-      {
-        "id": "1380011e614f378b",
-        "type": "window",
-        "children": [
-          {
-            "id": "932e9818c82d9653",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "c7c6106194e957c4",
+                "id": "b37fa0a82ae678e3",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
@@ -253,57 +255,28 @@
           }
         ],
         "direction": "vertical",
-        "x": -600,
-        "y": -1312,
-        "width": 600,
-        "height": 742,
-        "maximize": false,
-        "zoom": 1
-      },
-      {
-        "id": "0009f73641c3aa4d",
-        "type": "window",
-        "children": [
-          {
-            "id": "4b9ed14003dcd802",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "224ff2d856fbf45d",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "грамматика/склонения_сущ.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "склонения_сущ"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 31,
-        "y": -1295,
-        "width": 756,
-        "height": 938,
+        "x": 45,
+        "y": 33,
+        "width": 658,
+        "height": 941,
         "maximize": false,
         "zoom": 1
       }
     ]
   },
-  "active": "a89bce285f362b13",
+  "active": "a31298a325df9242",
   "lastOpenFiles": [
-    "грамматика/склонения_сущ.md",
+    "грамматика/Предлог σε.md",
+    "Без названия 2.md",
+    "tasks/Greek-it-easy/2611.md",
     "грамматика/Ειναι.md",
+    "грамматика/склонения_сущ.md",
+    "Без названия 1.md",
+    "Без названия.md",
+    "Хориков.pdf",
     "tasks/π99_τ16.md",
     "tasks/p103_t25.md",
-    "Хориков.pdf",
     "tasks/εναι.md",
-    "грамматика/Предлог σε.md",
     "εια.md",
     "Без названия.canvas",
     "Без названия 1.base",
