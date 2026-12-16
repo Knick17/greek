@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "5400e88daf638716",
@@ -196,7 +197,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "59578b2041377527",
+  "active": "29512b56f2d465ab",
   "lastOpenFiles": [
     "грамматика/Ειναι.md",
     "tasks/Greek-it-easy/9.12.md",
